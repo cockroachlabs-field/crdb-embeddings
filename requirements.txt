@@ -3,7 +3,7 @@ psycopg2-pool
 Flask==2.1.0
 Werkzeug==2.2.2
 waitress
-SQLAlchemy==2.0.25
+SQLAlchemy==2.0.59
 sqlalchemy-cockroachdb==2.0.1
 scikit-learn
 fastembed
